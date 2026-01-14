@@ -1,0 +1,9 @@
+{
+  "projects": {
+    "default": "nethaji-s-portfolio",
+    "my_portfolio_staging": "my-portfolio-81a62",
+    "staging": "nethaji-s-portfolio"
+  },
+  "targets": {},
+  "etags": {}
+}
